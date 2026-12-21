@@ -1,0 +1,4 @@
+[
+  { "id": "t1", "title": "DEWA Bill", "amount": -320.50, "type": "bill", "date": "2026-12-18" },
+  { "id": "t2", "title": "Apple Pay Top-up", "amount": 1000.00, "type": "topup", "date": "2026-12-17" }
+]
